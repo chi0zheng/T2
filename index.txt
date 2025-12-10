@@ -163,7 +163,7 @@
     {top:'73%', left:'25%', desc:'Day1-三部 SD 食品 ', hidden: true},
     {top:'79%', left:'36%', desc:'Day1-三部 SD 菸酒巧克力', hidden: true},
     {top:'87%', left:'36%', desc:'Day1-二部 SD 香化', hidden: true},
-    {top:'61.2%', left:'46%', desc:'Day1-三部 SD 巧克力', hidden: true},
+    {top:'58.9%', left:'50%', desc:'Day1-三部 SD 巧克力 godiva ', hidden: true},
     {top:'50%', left:'50%', desc:'Day1-一部 SD RV RogerVivier', hidden: true},
     {top:'45%', left:'50%', desc:'Day1-一部 SD CHLOE', hidden: true},
     {top:'40%', left:'50%', desc:'Day1-一部 SD Montblanc', hidden: true},
@@ -173,7 +173,7 @@
     {top:'78%', left:'46%', desc:'Day1-三部 SD 菸酒', hidden: true},
     {top:'87%', left:'46%', desc:'Day1-二部 SD 香化', hidden: true},
     {top:'65.8%', left:'38.28%', desc:'Day1-預售櫃台 置物區', hidden: true},
-    {top:'58.9%', left:'50%', desc:'Day1-二部 SQ 香化', hidden: true},
+    {top:'55%', left:'50%', desc:'Day1-二部 SQ 香化 香氛', hidden: true},
     {top:'70.6%', left:'55%', desc:'Day1-二部 SQ DIOR', hidden: true},
     {top:'75.4%', left:'55%', desc:'Day1-一部 SQ BV', hidden: true},
     {top:'80%', left:'55%', desc:'Day1-一部 SQ YSL', hidden: true},
@@ -185,7 +185,7 @@
     {top:'35%', left:'53%', desc:'Day1-一部 SD 太陽眼鏡', hidden: true},
     {top:'20%', left:'53%', desc:'Day2-三部 SJ 台灣大道', hidden: true},
     {top:'20%', left:'50%', desc:'Day2-一部 SF 05珠寶', hidden: true},
-    {top:'25%', left:'50%', desc:'Day2-一部 SF 14飾品 錶', hidden: true},
+    {top:'25%', left:'50%', desc:'Day2-一部 SD 14飾品 錶', hidden: true},
     {top:'20%', left:'66.5%', desc:'Day2-一部 SF 綜合精品 CK BALLY ALLSAINTS(AS) Marc Jacob(MJ)', hidden: true},
     {top:'20%', left:'70%', desc:'Day2-一部 SF TUMI', hidden: true},
     {top:'20%', left:'74.22%', desc:'員工餐廳 用餐區', hidden: true},
@@ -197,6 +197,7 @@
     {top:'4.86%', left:'61.5%', desc:'Day2-一部 SF Tory Burch', hidden: true},
     {top:'4.86%', left:'64%', desc:'Day2-一部 SF Longchamp', hidden: true},
     {top:'4.86%', left:'66.5%', desc:'Day2-一部 SF Victorias Secret 維多利亞的秘密', hidden: true},
+    {top:'4.86%', left:'19%', desc:'餐廳 美食 吃飯 用餐 ', hidden: true,desc:'小王煮瓜/好好吃大餛飩/馬祖新村/樂沐糕餅舖/繼光香香雞/VWI COFFEE BAR/烙張清真牛肉麵/蔬河'},
   ];
 
   // 預載圖片
