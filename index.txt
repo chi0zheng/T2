@@ -152,10 +152,9 @@
     {top:'4.86%', left:'86.72%', img:'SH菸酒.jpeg', desc:'Day2-三部 SH 菸酒'},
     {top:'4.86%', left:'91.80%', img:'SR.jpeg', desc:'Day1-三部 SR 台灣菸酒館'},
     {top:'4.86%', left:'94.14%', img:'SN.jpg', desc:'Day1-三部 SN 史博+文萃市集'},
-    {top:'33.5%', left:'24.5%', img:'SA香化.jpg', desc:'Day2-二部 SA 香化入境店'},
-    {top:'33.5%', left:'28.28%', img:'SA菸酒.jpg', desc:'Day2-三部 SA 菸酒入境店'},
-    {top:'33.5%', left:'9%', img:'SA菸酒-2.jpg', desc:'Day2-三部 SA 菸酒入境店'},
-
+    {top:'35%', left:'23%', img:'SA香化.jpg', desc:'Day2-二部 SA 香化入境店'},
+    {top:'35%', left:'26%', img:'SA菸酒.jpg', desc:'Day2-三部 SA 菸酒入境店'},
+    {top:'35%', left:'9%', img:'SA菸酒-2.jpg', desc:'Day2-三部 SA 菸酒入境店'},
 
     // 以下為隱藏點
     {top:'93.5%', left:'23.5%', desc:'Day1-一部 SQ HM 愛馬仕', hidden: true},
@@ -168,8 +167,8 @@
     {top:'45%', left:'50%', desc:'Day1-一部 SD CHLOE', hidden: true},
     {top:'40%', left:'50%', desc:'Day1-一部 SD Montblanc', hidden: true},
     {top:'35%', left:'50%', desc:'Day1-一部 SD  世界時區 錶', hidden: true},
-    {top:'60.2%', left:'46%', desc:'Day1-一部 SD ZEGNA', hidden: true},
-    {top:'66.2%', left:'46%', desc:'Day1-一部 SQ GUCCI GU', hidden: true},
+    {top:'63%', left:'48%', desc:'Day1-一部 SD ZEGNA', hidden: true},
+    {top:'66.2%', left:'48%', desc:'Day1-一部 SQ GUCCI GU', hidden: true},
     {top:'78%', left:'46%', desc:'Day1-三部 SD 菸酒', hidden: true},
     {top:'87%', left:'46%', desc:'Day1-二部 SD 香化', hidden: true},
     {top:'65.8%', left:'38.28%', desc:'Day1-預售櫃台 置物區', hidden: true},
@@ -184,6 +183,7 @@
     {top:'40%', left:'53%', desc:'Day1-一部 SD 高價錶', hidden: true},
     {top:'35%', left:'53%', desc:'Day1-一部 SD 太陽眼鏡', hidden: true},
     {top:'20%', left:'53%', desc:'Day2-三部 SJ 台灣大道', hidden: true},
+    {top:'20%', left:'38.2%', desc:'Day2-二部 SH 香氛/香水', hidden: true},
     {top:'20%', left:'50%', desc:'Day2-一部 SF 05珠寶', hidden: true},
     {top:'25%', left:'50%', desc:'Day2-一部 SD 14飾品 錶', hidden: true},
     {top:'20%', left:'66.5%', desc:'Day2-一部 SF 綜合精品 CK BALLY ALLSAINTS(AS) Marc Jacob(MJ)', hidden: true},
@@ -197,8 +197,11 @@
     {top:'4.86%', left:'61.5%', desc:'Day2-一部 SF Tory Burch', hidden: true},
     {top:'4.86%', left:'64%', desc:'Day2-一部 SF Longchamp', hidden: true},
     {top:'4.86%', left:'66.5%', desc:'Day2-一部 SF Victorias Secret 維多利亞的秘密', hidden: true},
-    {top:'4.86%', left:'19%', desc:'餐廳 美食 吃飯 用餐 ', hidden: true,desc:'小王煮瓜/好好吃大餛飩/馬祖新村/樂沐糕餅舖/繼光香香雞/VWI COFFEE BAR/烙張清真牛肉麵/蔬河'},
-  ];
+    {top:'4.86%', left:'21%',desc:'[[餐廳 美食]] 小王煮瓜 / 好好吃大餛飩 / 蔬河 / 烙張清真牛肉麵 /馬祖新村 / 樂沐糕餅舖 / 繼光香香雞/VWI COFFEE', hidden: true}, 
+    {top:'70%', left:'48%',desc:'[[餐廳 美食]] Jamba Juice / Wing Café / 吉豚屋 / 豆豆里 DODOLI /東京淺草炸雞專賣店 / 春水堂 / 星巴克 / 麥當勞 / 摩斯漢堡 / 雙月 ', hidden: true}, 
+    {top:'70%', left:'52%', img:'BINGO.jpg', desc:'正解：喜樂!! 我就問 你人生沒有更有意義的事嗎~', hidden: true},
+  ]
+;
 
   // 預載圖片
   dotsData.forEach(data => {
